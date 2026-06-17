@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Villa | Nəsillər üçün ev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">Villa <span>Əbədiyyət</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">Haqqında</a></li>
+      <li><a href="#gallery">Qalereya</a></li>
+      <li><a href="#features">Xüsusiyyətlər</a></li>
+      <li><a href="#contact">Əlaqə</a></li>
+    </ul>
+    <a href="tel:+994557000414" class="nav-cta">📞 Zəng edin</a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg" style="background-image:url('images/img1.jpeg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Bakı, Azərbaycan</p>
+      <h1 class="hero-title">Nəsillər üçün <em>ev</em></h1>
+      <p class="hero-sub">Bu ev bizim üçün doğma bir yuva olacaq — çox nəsilləri yaşadacaq bir əmanət.</p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn btn-primary">Qalereyaya bax</a>
+        <a href="#contact" class="btn btn-ghost">Əlaqə saxla</a>
+      </div>
+    </div>
+    <div class="hero-scroll">↓</div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-img-wrap">
+        <img src="images/img4.jpeg" alt="Villa cəbhəsi" class="about-img"/>
+        <div class="about-badge">4 mərtəbə · Klassik üslub</div>
+      </div>
+      <div class="about-text">
+        <p class="section-eyebrow">Ev haqqında</p>
+        <h2>Zaman sınağına dözən <em>gözəllik</em></h2>
+        <p>Bu ev bizim üçün doğma bir yuva olacaq — çox nəsilləri yaşadacaq bir əmanət. Hər daşı, hər balkonu, hər pəncərəsi sevgi ilə layihələndirilib.</p>
+        <p>Klassik Aralıq dənizi memarlığından ilham alan bu villa, ənənəvi islami naxışlarla bəzədilmiş balkon barmaqlıqları, qırmızı kirəmitli dam örtüyü və zərif sütunları ilə fərqlənir.</p>
+        <ul class="about-stats">
+          <li><span class="stat-num">4</span><span class="stat-lbl">Mərtəbə</span></li>
+          <li><span class="stat-num">4</span><span class="stat-lbl">Yataq otağı</span></li>
+          <li><span class="stat-num">1</span><span class="stat-lbl">Qaraj</span></li>
+          <li><span class="stat-num">∞</span><span class="stat-lbl">Xatirə</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="section-eyebrow center">Qalereya</p>
+      <h2 class="center">Hər bucaqdan <em>gözəllik</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item large" onclick="openLightbox('images/img1.jpeg')">
+        <img src="images/img1.jpeg" alt="Ön cəbhə"/>
+        <div class="gallery-caption">Ön cəbhə</div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/img5.jpeg')">
+        <img src="images/img5.jpeg" alt="Bucaq görünüşü"/>
+        <div class="gallery-caption">Bucaq görünüşü</div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/img4.jpeg')">
+        <img src="images/img4.jpeg" alt="Bağ tərəfdən"/>
+        <div class="gallery-caption">Bağ tərəfdən</div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/img2.jpeg')">
+        <img src="images/img2.jpeg" alt="Arxa quş baxışı"/>
+        <div class="gallery-caption">Arxa — quş baxışı</div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/img3.jpeg')">
+        <img src="images/img3.jpeg" alt="Yan cəbhə"/>
+        <div class="gallery-caption">Yan cəbhə</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <img src="" alt="" id="lightbox-img"/>
+  </div>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <p class="section-eyebrow center">Xüsusiyyətlər</p>
+      <h2 class="center">Diqqəti çəkən <em>detallar</em></h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🏛️</div>
+          <h3>Klassik memarlıq</h3>
+          <p>Aralıq dənizi üslubunda layihələndirilmiş, dekorativ pillar və qabarıq kənar daşları ilə.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌿</div>
+          <h3>Geniş balkonlar</h3>
+          <p>Hər mərtəbədə islami naxışlı taxta barmaqlıqlarla bəzədilmiş açıq balkonlar.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔴</div>
+          <h3>Qırmızı kirəmit dam</h3>
+          <p>Klassik Aralıq dənizi tərzi kirəmit dam örtüyü — davamlı və estetik.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚗</div>
+          <h3>Qaraj</h3>
+          <p>Alt mərtəbədə 1 avtomobil üçün geniş qaraj — rahat giriş yolu ilə.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💡</div>
+          <h3>Dekorativ işıqlandırma</h3>
+          <p>Fasadda klassik fənər tipli xarici lampalar — gecə görünüşünü əfsanəvi edir.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌳</div>
+          <h3>Yaşıllıqla əhatə</h3>
+          <p>Hər tərəfdən bağ, ağaclar və çiçəklərlə əhatə olunmuş sakit mühit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP & CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="section-eyebrow center">Ünvan & Əlaqə</p>
+      <h2 class="center">Bizi <em>tapın</em></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-block">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Ünvan</h4>
+              <p>Rəşid Bağırov küçəsi, Bakı, Azərbaycan</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4>Telefon</h4>
+              <a href="tel:+994557000414" class="phone-link">+994 55 700 04 14</a>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4>Görüş saatları</h4>
+              <p>B.e. – Şənbə: 09:00 – 19:00</p>
+            </div>
+          </div>
+          <a href="tel:+994557000414" class="btn btn-primary btn-full">📞 İndi zəng edin</a>
+          <a href="https://maps.google.com/?q=40.38639206999364,49.91142313289236" target="_blank" class="btn btn-outline btn-full">🗺️ Xəritədə aç</a>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d500!2d49.91142313289236!3d40.38639206999364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDIzJzExLjAiTiA0OcKwNTQnNDEuMSJF!5e0!3m2!1sen!2s!4v1718000000001"
+            width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Villa <span>Əbədiyyət</span></div>
+      <p class="footer-quote">"Bu ev bizim üçün doğma bir yuva olacaq — çox nəsilləri yaşadacaq bir əmanət."</p>
+      <p class="footer-copy">© 2026 · Bakı, Azərbaycan</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
